@@ -1,9 +1,7 @@
-*.class
+*~
+.gradle/
 build/
-gradle/
-gradlew
-gradlew.bat
+.idea/
 *.iml
-settings.gradle
-.gradle
-.idea
+*.class
+.gitattributes.tmp
